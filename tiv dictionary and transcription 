@@ -1,0 +1,27 @@
+
+tiv_dictionary = {
+    "ya": "Eat",
+    "yem": "Go",
+    "va": "Come",
+    "ma": "Drink",
+    "yav": "Sleep",
+    "iyom": "House",
+    "mngerem": "Water",
+    "ker": "Money",
+    "wam": "Child",
+    "ter": "Father",
+    "ngo": "Mother",
+    "mtswen": "Friend",
+    "ungwa": "Hear",
+    "mba": "See",
+    "weh": "Speak"
+}
+
+print(tiv_dictionary)
+
+word = input("Enter a Tiv word: ").lower()
+
+if word not in tiv_dictionary:
+    print(f"Sorry, we don't have {word} in the dictionary")
+else:
+    print(tiv_dictionary[word])
